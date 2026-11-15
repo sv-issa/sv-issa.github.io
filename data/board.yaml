@@ -16,13 +16,9 @@ members:
       security certifications: Pyrotechnic Operator, Avy-1 and is a PADI Rescue Diver. He
       was raised in Tokyo, speaks Japanese and is well versed in the culture and cuisine of Japan.
 
-  - role: Vice President
-    email: vicepresident@sv-issa.org
-    vacant: true
-
   - name: Tyler Pinckard
-    role: Treasurer
-    email: treasurer@sv-issa.org
+    email: vicepresident@sv-issa.org
+    role: Vice President
     photo: "/images/avatar-placeholder.png"
     bio: |
       Tyler is responsible for managing the chapter books, payment arrangements to vendors,
@@ -31,9 +27,13 @@ members:
       Privacy Officer. A U.S. Army Officer veteran, Tyler joined SV-ISSA in 2019 and used
       the chapter's study program to earn his CISSP.
 
+  - role: Treasurer
+    email: treasurer@sv-issa.org
+    vacant: true
+
   - name: Victor Chang
-    role: Volunteer Director
-    email: volunteer@sv-issa.org
+    role: Membership Director
+    email: membership@sv-issa.org
     photo: "/images/avatar-placeholder.png"
     bio: |
       Victor has over 20 years of experience in SaaS, payments, cybersecurity, and autonomous
@@ -41,6 +41,10 @@ members:
       including the CISO role at Vubiquity. He is currently Head of IT, Compliance, and
       Enterprise Security at Xage Security, focused on IoT and critical infrastructure. Victor
       also volunteers at the nonprofit Pocket Security as Director of Security Assessments.
+
+  - role: Volunteer Director
+    email: volunteer@sv-issa.org
+    vacant: true
 
   - name: Elissa Silveira
     role: Recording Director
@@ -62,10 +66,6 @@ members:
       the U.S. Air Force, SAIC, Nokia, NetScreen, Juniper Networks, and Horizon3.ai. He
       develops programs designed to build practitioners, not test-takers. The G.R.I.T. program
       is the fullest expression of that conviction.
-
-  - role: Membership Director
-    email: membership@sv-issa.org
-    vacant: true
 
   - name: Fred Anderson
     role: Event Director

@@ -8,5 +8,5 @@ The Information Systems Security Association (ISSA) is a not-for-profit, interna
 
 Our chapter is comprised of over 250 Silicon Valley Information Security Staff, Consultants, Managers, Executives, and other business professionals. Our members come from Small Businesses and Fortune 100 companies. Our demographics are diverse, yet we share the common thread that we understand the criticality of Information Security as an enabler of today's key business objectives and the improvements that will come tomorrow.
 
-[Join SV-ISSA](https://www.issa.org/general/register_member_type.asp?)
+[Join SV-ISSA](https://www.members.issa.org/page/join-now)
 

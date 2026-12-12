@@ -6,15 +6,9 @@ members:
   - name: Mike Skurko
     role: President
     email: president@sv-issa.org
-    photo: "/images/avatar-placeholder.png"
+    photo: "/images/skurko_headshot.jpeg"
     bio: |
-      Mike Skurko is the President of the Silicon Valley ISSA. He is the Co-Founder and
-      Principal Consultant at [PRE](https://www.preglobalsolutions.com/) working exclusively
-      with cybersecurity startups as a vCRO and Advisor providing security strategies, GTM,
-      and revenue generation. He's worked for or advised over 23 startups and seen two IPOs
-      and four acquisitions. Beyond his day job(s) in cybersecurity he holds three non-cyber
-      security certifications: Pyrotechnic Operator, Avy-1 and is a PADI Rescue Diver. He
-      was raised in Tokyo, speaks Japanese and is well versed in the culture and cuisine of Japan.
+     Michael Skurko is the President of the Silicon Valley ISSA where he has served on the Board of Directors for 10 years and held a previous role as the Vice President of the Chapter for five years. He is the Founder and Principal Consultant at  PRE working exclusively with cybersecurity startups as a vCRO and advisor providing security strategies, GTM and revenue generation. He’s worked for or advised over 30 startups which resulted in two IPOs and four acquisitions. Additionally he is a co-founder at CLIC - a Cyber Leaders Investment Circle. Beyond his day job(s) in cybersecurity he holds three non-cyber security certifications: Pyrotechnic Operator, Avy-1 and is a PADI Rescue Diver. He was raised in Tokyo, speaks the Japanese language and is well versed in the business culture and cuisine of Japan. 
 
   - name: Tyler Pinckard
     email: vicepresident@sv-issa.org
@@ -46,9 +40,16 @@ members:
     email: volunteer@sv-issa.org
     vacant: true
 
-  - name: Elissa Silveira
+
+  - name: Habibeh Deyhim
     role: Recording Director
     email: recordingdirector@sv-issa.org
+    photo: "/images/avatar-placeholder.png"
+    bio:
+
+  - name: Elissa Silveira
+    role: Communications Director
+    email: communicationdirector@sv-issa.org
     photo: "/images/avatar-placeholder.png"
     bio: |
       Elissa ensures accurate documentation and preservation of official records, board

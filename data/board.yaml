@@ -36,9 +36,9 @@ members:
       Enterprise Security at Xage Security, focused on IoT and critical infrastructure. Victor
       also volunteers at the nonprofit Pocket Security as Director of Security Assessments.
 
-  - role: Volunteer Director
-    email: volunteer@sv-issa.org
-    vacant: true
+#  - role: Volunteer Director
+#    email: volunteer@sv-issa.org
+#    vacant: true
 
 
   - name: Habibeh Deyhim

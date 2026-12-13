@@ -44,8 +44,9 @@ members:
   - name: Habibeh Deyhim
     role: Recording Director
     email: recordingdirector@sv-issa.org
-    photo: "/images/avatar-placeholder.png"
-    bio:
+    photo: "/images/habibeh-deyhim.jpg"
+    bio: |
+      Habibeh is a cybersecurity executive and speaker with over 23 years of experience spanning product development, enterprise IT, and customer strategy. Following a 12-year tenure at Cisco, where she contributed to Packet Tracer, she led IT infrastructure and security portfolios across the pharmaceutical and semiconductor industries before stepping into leadership roles at top cybersecurity innovators including Qualys, Imperva, Horizon3, and ArmorCode. Today, as an entrepreneur and advisor she specializes in translating offensive and defensive security insights into business resilience and customer trust, while advocating for women in technical and executive security roles.
 
   - name: Elissa Silveira
     role: Communications Director
